@@ -5,7 +5,7 @@ from openpyxl.utils import get_column_letter
 
 
 def _formatar_aba(aba):
-    """Cabeçalho em negrito com fundo cinza e colunas com largura ajustada."""
+    """Cabeçalho com fundo cinza e largura ajustada."""
     for celula in aba[1]:
         celula.font = Font(bold=True)
         celula.fill = PatternFill("solid", start_color="D9D9D9")
