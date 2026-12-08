@@ -1,0 +1,11 @@
+{
+  "01310100": {"cidade": "São Paulo", "uf": "SP"},
+  "01001000": {"cidade": "São Paulo", "uf": "SP"},
+  "20040020": {"cidade": "Rio de Janeiro", "uf": "RJ"},
+  "30130000": {"cidade": "Belo Horizonte", "uf": "MG"},
+  "80010000": {"cidade": "Curitiba", "uf": "PR"},
+  "90010000": {"cidade": "Porto Alegre", "uf": "RS"},
+  "40020000": {"cidade": "Salvador", "uf": "BA"},
+  "70040010": {"cidade": "Brasília", "uf": "DF"},
+  "60060000": {"cidade": "Fortaleza", "uf": "CE"}
+}

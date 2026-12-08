@@ -1,0 +1,23 @@
+id_pedido,cliente,produto,valor,moeda,cep,data_pedido
+1001,Ana Souza,Teclado mecânico,350.00,BRL,01310-100,2026-11-03
+1002,Bruno Lima,Mouse gamer,45.00,USD,20040-020,2026-11-03
+1003,Carla Dias,Monitor 24",199.90,EUR,30130-000,2026-11-04
+1004,Diego Alves,Webcam HD,280.00,BRL,80010-000,2026-11-04
+1005,Elisa Prado,Headset,60.00,USD,90010-000,2026-11-05
+1006,Fábio Ramos,Cadeira ergonômica,890.00,BRL,40020-000,2026-11-05
+1007,Gabriela Nunes,SSD 1TB,75.00,EUR,01001-000,2026-11-06
+1008,Henrique Melo,Hub USB-C,120.00,BRL,70040-010,2026-11-06
+1009,Isabela Costa,Notebook stand,35.00,USD,60060-000,2026-11-07
+1010,João Pedro,Mousepad XL,59.90,BRL,01310-100,2026-11-07
+1011,Karen Ribeiro,Microfone USB,150.00,USD,20040-020,2026-11-08
+1012,Leonardo Cruz,Teclado mecânico,350.00,BRL,80010-000,2026-11-08
+1013,Marina Teixeira,Monitor 27",420.00,EUR,90010-000,2026-11-09
+1014,Nicolas Braga,Cabo HDMI,25.00,BRL,30130-000,2026-11-09
+1015,Olivia Rocha,Luminária LED,-40.00,BRL,01001-000,2026-11-10
+1016,Paulo Vieira,Mouse gamer,45.00,GBP,40020-000,2026-11-10
+1017,Quésia Moura,Webcam HD,280.00,BRL,1234,2026-11-11
+1018,,Headset,60.00,USD,70040-010,2026-11-11
+1019,Rafael Dantas,SSD 1TB,75.00,EUR,60060-000,2026-11-12
+1020,Sofia Almeida,Hub USB-C,120.00,BRL,01310-100,2026-11-12
+1021,Tiago Barros,Cadeira ergonômica,890.00,BRL,99999-999,2026-11-13
+1022,Úrsula Pinto,Microfone USB,150.00,USD,20040-020,2026-11-13
