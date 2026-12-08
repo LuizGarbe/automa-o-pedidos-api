@@ -1,4 +1,4 @@
-"""Testes básicos. As chamadas de API são simuladas (mock), então não precisam de internet.
+"""Testes básicos. Chamadas de API são simuladas (mock), não precisam de internet.
 
 Rodar com:  pytest
 """
