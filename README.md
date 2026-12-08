@@ -63,7 +63,7 @@ cd automacao-pedidos-api
 
 # 2. criar o ambiente virtual e instalar as dependências
 python -m venv .venv
-source .venv/bin/activate        # no Windows: .venv\Scripts\activate
+source .venv/bin/activate      
 pip install -r requirements.txt
 
 # 3. executar (usa as APIs reais)
@@ -139,4 +139,4 @@ Os testes cobrem a limpeza de CEP, as regras de validação, a conversão de moe
 
 ## 👤 Autor
 
-**Seu Nome** — estudante de [seu curso] · [LinkedIn](https://linkedin.com/in/seu-usuario) · [GitHub](https://github.com/seu-usuario)
+**Luiz Garbeloto** — estudante de Data Science ·
