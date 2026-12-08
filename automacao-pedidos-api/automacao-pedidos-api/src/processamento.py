@@ -1,4 +1,4 @@
-"""Leitura, validação e tratamento dos pedidos com pandas."""
+"""Validação e tratamento dos pedidos com pandas."""
 import logging
 
 import pandas as pd
